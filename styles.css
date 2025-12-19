@@ -1,0 +1,202 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #87ceeb, #f0f8ff);
+    margin: 0;
+    padding: 0;
+    color: #333;
+    animation: fadeIn 1s ease-in;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+  }
+  
+  .header h1 {
+    font-size: 2.5rem;
+    color: #007bff;
+    animation: slideIn 1s ease-in-out;
+  }
+  
+  .header p {
+    font-size: 1.2rem;
+    color: #555;
+    margin: 5px 0 20px;
+  }
+  
+  .search {
+    margin: 20px 0;
+  }
+  
+  #city {
+    padding: 10px;
+    width: 70%;
+    max-width: 300px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: all 0.3s;
+  }
+  
+  #city:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: transform 0.2s, background 0.3s;
+  }
+  
+  button:hover {
+    background: linear-gradient(135deg, #0056b3, #003f7f);
+    transform: scale(1.1);
+  }
+  
+  /* About Weather Section */
+  .about-weather {
+    margin: 50px 0;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  .about-weather h2 {
+    font-size: 2rem;
+    color: #007bff;
+  }
+  
+  .about-weather p {
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  /* Weather Tips Section */
+  .weather-tips {
+    margin: 50px 0;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+  }
+  
+  .weather-tips h2 {
+    font-size: 2rem;
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 20px;
+  }
+  
+  .tips {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .tip-card {
+    flex: 1;
+    padding: 15px;
+    background: #f0f8ff;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .tip-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Contact Us Section */
+  .contact-us {
+    margin: 50px 0;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  .contact-us h2 {
+    font-size: 2rem;
+    color: #007bff;
+    margin-bottom: 20px;
+  }
+  
+  .contact-us form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .contact-us input,
+  .contact-us textarea {
+    width: 80%;
+    max-width: 400px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+  
+  .contact-us input:focus,
+  .contact-us textarea:focus {
+    border-color: #007bff;
+  }
+  
+  .contact-us button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: transform 0.2s, background 0.3s;
+  }
+  
+  .contact-us button:hover {
+    background: linear-gradient(135deg, #0056b3, #003f7f);
+    transform: scale(1.1);
+  }
+  
+  /* Footer Section */
+  .footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 10px;
+    background-color: #0056b3;
+    color: white;
+    border-radius: 5px;
+    font-size: 0.9rem;
+  }
+  
+  .footer a {
+    color: #ffd700;
+    text-decoration: none;
+  }
+  
+  .footer a:hover {
+    text-decoration: underline;
+  }
+  

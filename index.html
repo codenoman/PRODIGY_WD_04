@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Update</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Weather Update 🌤️</h1>
+      <p>Get real-time weather updates for your favorite city</p>
+    </header>
+
+    <div class="search">
+      <input type="text" id="city" placeholder="Enter city">
+      <button onclick="getWeather()">Get Weather</button>
+    </div>
+
+    <div class="weather-info" id="weather-info">
+      <!-- Weather info will be dynamically displayed here -->
+    </div>
+
+    <div id="notification"></div>
+  </div>
+
+  <!-- About Weather Section -->
+  <section class="about-weather">
+    <h2>About Weather</h2>
+    <p>Weather is the state of the atmosphere at a particular place and time, including factors like temperature, humidity, wind, and precipitation. Monitoring the weather is essential for planning activities, travel, and ensuring safety during extreme conditions.</p>
+  </section>
+
+  <!-- Tips for Different Weather Conditions -->
+  <section class="weather-tips">
+    <h2>Tips for Different Weather Conditions</h2>
+    <div class="tips">
+      <div class="tip-card">
+        <h3>Sunny Days</h3>
+        <p>Wear sunscreen, stay hydrated, and avoid peak sun hours to prevent heat exhaustion.</p>
+      </div>
+      <div class="tip-card">
+        <h3>Rainy Days</h3>
+        <p>Carry an umbrella, wear waterproof shoes, and avoid slippery areas.</p>
+      </div>
+      <div class="tip-card">
+        <h3>Cold Weather</h3>
+        <p>Dress in layers, keep your extremities warm, and drink warm beverages.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us Section -->
+  <section class="contact-us">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>Powered by <a href="https://openweathermap.org/" target="_blank">OpenWeatherMap</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
